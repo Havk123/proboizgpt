@@ -1,0 +1,8 @@
+{
+  "name": "ProGPT",
+  "description": "An AI personal assistant inspired by Jarvis and Friday, designed to assist users through natural conversation (voice and text). It features a ChatGPT-style interface, multiple personalities and voices, and simulates advanced capabilities like memory and live data access.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}

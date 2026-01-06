@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProGPT</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --background: #050505;
+      --background-secondary: #111;
+      --background-tertiary: #1a1a1a;
+      --text-primary: #e5e7eb; /* gray-200 */
+      --text-secondary: #9ca3af; /* gray-400 */
+      --text-tertiary: #6b7280; /* gray-500 */
+      --border-primary: rgba(255, 255, 255, 0.1);
+      --border-secondary: rgba(255, 255, 255, 0.05);
+      --accent: #3b82f6; /* blue-500 */
+      --accent-hover: #2563eb; /* blue-600 */
+      --accent-text: #60a5fa; /* blue-400 */
+      --accent-subtle: rgba(59, 130, 246, 0.1);
+      --accent-border: rgba(59, 130, 246, 0.2);
+    }
+
+    html.light {
+       --background: #f9fafb; /* gray-50 */
+      --background-secondary: #ffffff;
+      --background-tertiary: #f3f4f6; /* gray-100 */
+      --text-primary: #111827; /* gray-900 */
+      --text-secondary: #4b5563; /* gray-600 */
+      --text-tertiary: #9ca3af; /* gray-400 */
+      --border-primary: rgba(0, 0, 0, 0.1);
+      --border-secondary: rgba(0, 0, 0, 0.05);
+      --accent: #2563eb; /* blue-600 */
+      --accent-hover: #1d4ed8; /* blue-700 */
+      --accent-text: #2563eb; /* blue-600 */
+      --accent-subtle: rgba(59, 130, 246, 0.1);
+      --accent-border: rgba(59, 130, 246, 0.3);
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--background);
+      color: var(--text-primary);
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes wave {
+      0% { transform: scale(0.5); opacity: 0; border-width: 3px; }
+      20% { opacity: 0.7; }
+      100% { transform: scale(2.5); opacity: 0; border-width: 0.5px; }
+    }
+    @keyframes live-pulse {
+      0%, 100% { box-shadow: 0 0 15px var(--accent-subtle), 0 0 5px var(--accent-border) inset; }
+      50% { box-shadow: 0 0 25px var(--accent-subtle), 0 0 5px var(--accent-border) inset; }
+    }
+    @keyframes edge-lighting-fade {
+      0%, 100% {
+        opacity: 0;
+        box-shadow: inset 0 0 0px 0px var(--accent);
+      }
+      50% {
+        opacity: 1;
+        box-shadow: inset 0 0 15px 5px var(--accent), inset 0 0 30px 10px var(--accent-subtle);
+      }
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: 'var(--background)',
+            'background-secondary': 'var(--background-secondary)',
+            'background-tertiary': 'var(--background-tertiary)',
+            'text-primary': 'var(--text-primary)',
+            'text-secondary': 'var(--text-secondary)',
+            'text-tertiary': 'var(--text-tertiary)',
+            'border-primary': 'var(--border-primary)',
+            'border-secondary': 'var(--border-secondary)',
+            'accent': 'var(--accent)',
+            'accent-hover': 'var(--accent-hover)',
+            'accent-text': 'var(--accent-text)',
+            'accent-subtle': 'var(--accent-subtle)',
+            'accent-border': 'var(--accent-border)',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
