@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { GoogleGenAI, GenerateContentResponse, Content, FunctionDeclaration, Type, Chat, Part } from '@google/genai';
+import { Analytics } from '@vercel/analytics/react';
 import { Header } from './components/Header';
 import { ChatHistory } from './components/ChatHistory';
 import { InputBar } from './components/InputBar';
@@ -813,6 +814,7 @@ const App: React.FC = () => {
         onDeleteMemory={handleDeleteMemory}
         onStartRecognition={handleStartRecognition}
       />
+      <Analytics />
     </div>
   );
 };
